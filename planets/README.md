@@ -15,3 +15,5 @@ Credits below are probable sources, not verified. Check the license before any p
 | uranus.png | NASA/JPL (Voyager 2) |
 
 Note: these are screenshots (thin grey borders on some edges, mostly 16:9 landscape). Crop before using full-screen in 9:16.
+| new-moon-ai.jpg | AI-generated (Seedream 4.5), 9:16 |
+| full-moon-ai.jpg | AI-generated (Seedream 4.5), 9:16 |
